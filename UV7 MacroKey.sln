@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.36631.11
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UV7 MacroKey", "UV7 MacroKey.csproj", "{7F0E0986-B1F3-4A85-85DB-8FA64E0B7882}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F0E0986-B1F3-4A85-85DB-8FA64E0B7882}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F0E0986-B1F3-4A85-85DB-8FA64E0B7882}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F0E0986-B1F3-4A85-85DB-8FA64E0B7882}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F0E0986-B1F3-4A85-85DB-8FA64E0B7882}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2496F146-1244-43CD-B9F4-C72FE92B1EBB}
+	EndGlobalSection
+EndGlobal
