@@ -1,6 +1,6 @@
 # UV7 MacroKey
 
-## Run Programs or open files with a Keypress only
+## Run programs or open files with a keypress only
 
 Runs in the background as a tray application
 
